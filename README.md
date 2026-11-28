@@ -1,6 +1,6 @@
 # Laravel Payment Strategies
 
-A small Laravel API that demonstrates how one payment workflow can use two fictional providers. Moonstamp and Paperorbit run in the PHP process and return deterministic fixtures.
+A Laravel API that uses the Strategy pattern to run one payment workflow through two fictional providers, Moonstamp and Paperorbit. The demo covers provider selection, normalized payment states, signed webhooks, and duplicate delivery handling.
 
 ## Features
 
